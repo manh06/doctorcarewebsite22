@@ -1,0 +1,62 @@
+<% extend("../app.ejs") %>
+<section class="detail-nav">
+    <div class="container">
+        <div class="container">
+            <div class="row">
+                <div class="col-2">
+                    <div class="menu-title text-decoration-none">
+                        <a href="/" class="text-decoration-none">
+                            <img class="menu-nav" src="/images/background/smile.png" alt="img logo">
+                            <span class="text-decoration-none">Booking care</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-8 d-flex flex-row justify-content-center align-self-center menu-type">
+                    <span class="d-block"><a href="/" class="text-decoration-none">Homepage</a></span>
+                    <span class="d-block mx-5"><a href="/for-patients" class="text-decoration-none">Dành cho bệnh nhân</a></span>
+                    <span class="d-block"><a href="/for-doctors" class="text-decoration-none">Dành cho bác sỹ</a></span>
+                </div>
+                <div class="col-2 d-flex justify-content-center align-items-center">
+                    <span><a href="#" target="_blank" class="text-decoration-none">Trợ giúp?</a></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="detail-info-specialization">
+    <div class="container">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mt-3">
+                    <a class="text-decoration-none" href="/">Homepage </a><span aria-hidden="true">&raquo;</span>
+                    <span style="text-transform: uppercase">
+                    Thông tin lịch trình
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="detail-info-booking mt-3">
+    <div class="container">
+        <div class="container">
+            <div class="row">
+                <div class="col-8 mx-auto">
+                    <h2>Đã đặt lịch hẹn thành công!</h2>
+                    <hr>
+                    <div class="booking-success row">
+                        <div class="right-booking col-3 d-flex flex-column ">
+                                <img src="/images/users/<%= patient.getDataValue('doctorAvatar')%>">
+                                <div class="mt-2"><%= patient.getDataValue('doctorName')%></div>
+                        </div>
+                        <div class="left-booking col-9 mt-3">
+                            <div> Cảm ơn bạn đã đặt lịch khám với DoctorCare. Hệ thống đã ghi nhận lịch hẹn.
+                                Nhân viên hỗ trợ sẽ gọi điện để xác nhận trong vòng 24 giờ sau khi đặt lịch.</div>
+                            <div class="mt-2">Cần giúp đỡ hãyliee hệ: 911 911 </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
